@@ -2,13 +2,7 @@
 
 Interface web d'une plateforme communautaire où les membres collectent chaque jour des points SNL, accomplissent des missions et invitent leur réseau.
 
-> Le site est actuellement hors ligne. Les captures ci-dessous montrent l'interface.
-
-## Captures d'écran
-
-| Accueil | Tableau de bord membre | Espace administrateur |
-|---|---|---|
-| ![Accueil](docs/accueil.png) | ![Tableau de bord](docs/dashboard.png) | ![Administration](docs/admin.png) |
+> Le site est actuellement hors ligne.
 
 ## Fonctionnalités
 
