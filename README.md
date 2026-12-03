@@ -1,36 +1,37 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+# Sunalaa
 
-## Getting Started
+Interface web d'une plateforme communautaire où les membres collectent chaque jour des points SNL, accomplissent des missions et invitent leur réseau.
 
-First, run the development server:
+> Le site est actuellement hors ligne. Les captures ci-dessous montrent l'interface.
+
+## Captures d'écran
+
+| Accueil | Tableau de bord membre | Espace administrateur |
+|---|---|---|
+| ![Accueil](docs/accueil.png) | ![Tableau de bord](docs/dashboard.png) | ![Administration](docs/admin.png) |
+
+## Fonctionnalités
+
+- Collecte quotidienne de points avec bonus de fidélité
+- Missions, classement et podium
+- Parrainage : lien d'invitation et suivi des filleuls
+- Profil membre : niveaux, missions accomplies et réseau
+- Formations avec pages de détail
+- Espace administrateur : utilisateurs, points, missions, notifications, statistiques et exports
+
+## Stack technique
+
+- Next.js 16 (App Router)
+- React 19
+- Tailwind CSS 4
+
+## Installation
 
 ```bash
+git clone https://github.com/Honorine684/sunalaa_front.git
+cd sunalaa_front
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
-
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
-
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+L'application est disponible sur http://localhost:3000.
