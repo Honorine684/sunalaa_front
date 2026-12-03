@@ -4,6 +4,10 @@ Interface web d'une plateforme communautaire où les membres collectent chaque j
 
 > Le site est actuellement hors ligne.
 
+| Accueil | Espace membre | Administration |
+|---|---|---|
+| ![Accueil](docs/accueil.png) | ![Espace membre](docs/dashboard.png) | ![Administration](docs/admin.png) |
+
 ## Fonctionnalités
 
 - Collecte quotidienne de points avec bonus de fidélité
